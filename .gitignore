@@ -1,0 +1,28 @@
+node_modules/
+dist/
+# Java
+target/
+*.class
+*.jar
+.mvn/
+mvnw
+mvnw.cmd
+
+# Python
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.log
+
+# Sensitive
+.env
+
+# Backups
+BugTracker.zip
